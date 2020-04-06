@@ -12,7 +12,7 @@ Some mods require to be injected before forge itself. This is not possible witho
 }
 ```
 
-Practical example (uses `follows` key, not required for "launchwrapperTweakerForceNext"):
+Practical example (uses `follows` key, not required for `"launchwrapperTweakerForceNext"`):
 ```json
 {
     "url": "http://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_F5.jar",
