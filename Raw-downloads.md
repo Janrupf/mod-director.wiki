@@ -37,8 +37,8 @@ Sometimes you can't use a direct download link, but your link might be labeled w
 Practical example:
 ```json
 {
-    "url": "http://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_F5.jar",
-    "follows": ["Download OptiFine_1.12.2_HD_U_F5.jar"],
-    "fileName": "Optifine_1.12.2_HD_U_F5.jar"
+    "url": "https://www.mediafire.com/file/646bzvu0z4e92vf/Tekklands-Pre-Re-1.0.jar/file",
+    "follows": ["Download (247.65KB)"],
+    "fileName": "Tekklands-Pre-Re-1.0.jar"
 }
 ```
