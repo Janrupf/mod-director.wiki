@@ -7,7 +7,7 @@ Often you want to validate, that the file you downloaded is the file you expect.
 {
     "url": "https://my-mod.com/download/mod.jar",
     "hash": {
-        "algorithm": "SHA-256"
+        "algorithm": "SHA-256",
         "value": "fb7b04aeb26dfa82eb28807f282e7acd130630358e44d6cee189f313e02b5cb9"
     }
 }
