@@ -13,3 +13,15 @@ In general, the structure might look like this:
 |- resourcepacks
 |- shaderpacks
 ```
+
+## Naming your files
+Ideally, you should name your configurations files like `<modid>.<download type>.json`. This scheme is kind of enforced, due to the fact, that the file needs to end with certain names to be recognized.
+
+So some names could be:
+- optifine.url.json
+- jei.curse.json
+- open-computers.curse.json
+- your-mod.url.json
+
+## Validating downloaded files
+See [General options > Hashing](https://github.com/Janrupf/mod-director/wiki/General-options#hashing)
