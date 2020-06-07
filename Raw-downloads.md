@@ -42,3 +42,4 @@ Practical example:
     "fileName": "Tekklands-Pre-Re-1.0.jar"
 }
 ```
+_This feature is supported in version 1.0+_
