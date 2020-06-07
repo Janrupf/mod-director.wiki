@@ -15,3 +15,5 @@ The icon can be a path like: `my-pack-icon.png` (the icon file should be within 
 Alternatively, if you want to store your icon online, you may use an url like: `https://modpacks.com/my-pack-icon.png`)
 
 The supported formats depend on the JVM, however, png will usually be safe to use everywhere.
+
+_This feature is supported  in version 1.4+_
