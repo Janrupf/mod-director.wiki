@@ -1,0 +1,17 @@
+# Modpack configuration
+The special file modpack.json contains metadata about the modpack itself. This currently includes a name and optionally an icon:
+
+```json
+{
+    "packName": "My Modpack",
+    "icon": "<path to icon>"
+}
+```
+
+Both icon and name will be displayed in the installation window, they however have no further effects.
+
+### About the icon
+The icon can be a path like: `my-pack-icon.png` (the icon file should be within the configuration directory of ModDirector).
+Alternatively, if you want to store your icon online, you may use an url like: `https://modpacks.com/my-pack-icon.png`)
+
+The supported formats depend on the JVM, however, png will usually be safe to use everywhere.
