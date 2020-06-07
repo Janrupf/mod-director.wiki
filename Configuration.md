@@ -7,12 +7,17 @@ In general, the structure might look like this:
 .minecraft
 |- config
   |- mod-director
+    |- modpack.json
     |- optifine.url.json
     |- jei.curse.json
   |- another-mod
 |- resourcepacks
 |- shaderpacks
 ```
+
+## modpack.json
+This is a special file containing meta information about your modpack. You can put information which you want to be displayed during installation here.
+See [Modpack](https://github.com/Janrupf/mod-director/wiki/Modpack) for furhter information.
 
 ## Naming your files
 Ideally, you should name your configurations files like `<modid>.<download type>.json`. This scheme is kind of enforced, due to the fact, that the file needs to end with certain names to be recognized.
