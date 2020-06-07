@@ -23,3 +23,4 @@ Practical example (uses `follows` key, not required for `"launchwrapperTweakerFo
     }
 }
 ```
+_This feature is supported in version 1.0+_
