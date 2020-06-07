@@ -23,3 +23,4 @@ the download url. Please note that it is easy to type `ID` instead of `Id`, whic
 com.fasterxml.jackson.databind.exc.MismatchedInputException: Missing required creator property 'addonId' (index 0)
  at [Source: (sun.nio.ch.ChannelInputStream); line: 4, column: 1] (through reference chain: net.jan.moddirector.core.configuration.type.CurseRemoteMod["addonId"])
 ```
+_This feature is supported in version 1.0+_
