@@ -30,3 +30,5 @@ strongest, the last one being the weakest, but also most commonly supported one.
 once one has failed, no other are being checked. If no supported one is found, ModDirector assumes the hashes match.
 
 A good combination of hashes should always be `SHA-256` and `MD5`. Feel free to add others if you need to, but note that as stated above not all Java implementations might support them.
+
+_This feature is supported in version 1.2+_
