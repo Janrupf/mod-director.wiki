@@ -1,5 +1,5 @@
 # Modpack configuration
-The special file modpack.json contains metadata about the modpack itself. This currently includes a name and optionally an icon:
+The special file `modpack.json` contains metadata about the modpack itself. This currently includes a name and optionally an icon:
 
 ```json
 {
