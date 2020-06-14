@@ -32,3 +32,17 @@ once one has failed, no other are being checked. If no supported one is found, M
 A good combination of hashes should always be `SHA-256` and `MD5`. Feel free to add others if you need to, but note that as stated above not all Java implementations might support them.
 
 _This feature is supported in version 1.2+_
+
+### Side config
+Sometimes you just want a mod to be either loaded on the server or the client. To do so, a side value can be specified in the metadata.
+```json
+{
+    "url": "https://my-mod.com/download/mod.jar",
+    "metadata": {
+        "side": "CLIENT"
+    }
+}
+````
+`side` can be `CLIENT` or `SERVER`. `BOTH` has been omitted, if you want the mod to load everywhere, just omit the `side` metadata field.
+
+_This feature is supported in version 1.4+_
