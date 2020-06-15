@@ -15,7 +15,7 @@ The special file `modpack.json` contains metadata about the modpack itself. This
 Both icon and name will be displayed in the installation window, they however have no further effects.
 
 ### About the icon
-The icon can be a path like: `my-pack-icon.png` (the icon file should be within the configuration directory of ModDirector).
+The icon can be a path like: `my-pack-icon.png` (the path of the icon file is relative to the minecraft root directory, so `config/mod-director/logo.png` would load the logo from the ModDirector config directory).
 Alternatively, if you want to store your icon online, you may use an url like: `https://modpacks.com/my-pack-icon.png`.
 `width` and `height` are optional, if not set the image own dimensions will be used.
 
