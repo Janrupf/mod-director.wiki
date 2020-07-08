@@ -3,7 +3,7 @@
 First of all, your file needs to end with `.url.json`. Then, the format needs to be the following:
 ```json
 {
-    "url": "https://mymod.com/download/mod.jar",
+    "url": "https://mymod.com/download/mod.jar"
 }
 ```
 
