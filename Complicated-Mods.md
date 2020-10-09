@@ -16,7 +16,7 @@ Practical example (uses `follows` key, not required for `"launchwrapperTweakerFo
 ```json
 {
     "url": "http://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_F5.jar",
-    "follows": ["Download OptiFine_1.12.2_HD_U_F5.jar"],
+    "follows": ["OptiFine 1.12.2 HD U F5"],
     "fileName": "Optifine_1.12.2_HD_U_F5.jar",
     "options": {
         "launchwrapperTweakerForceNext": true
