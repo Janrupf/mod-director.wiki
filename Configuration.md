@@ -30,3 +30,6 @@ So some names could be:
 
 ## Validating downloaded files
 See [General options > Hashing](https://github.com/Janrupf/mod-director/wiki/General-options#hashing)
+
+## Making mods optional
+See [Installation policy](https://github.com/Janrupf/mod-director/wiki/Installation-policy)
