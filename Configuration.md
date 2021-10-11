@@ -29,7 +29,7 @@ So some names could be:
 - your-mod.url.json
 
 ## Validating downloaded files
-See [General options > Hashing](https://github.com/Janrupf/mod-director/wiki/General-options#hashing)
+See [Metadata > Hashing](https://github.com/Janrupf/mod-director/wiki/Metadata#hashing)
 
 ## Making mods optional
 See [Installation policy](https://github.com/Janrupf/mod-director/wiki/Installation-policy)
