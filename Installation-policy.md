@@ -63,4 +63,4 @@ When allowing the user to select mods, the name of the mod is displayed. ModDire
 ### `description`
 A small description is displayed when allowing the user to select which mods to install. In this description you should make clear what the mod is and why the user might want to install it.
 
-This feature is supported in version 1.5+
+_This feature is supported in version 1.5+_
